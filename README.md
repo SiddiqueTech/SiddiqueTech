@@ -2,8 +2,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-siddique-4a4258405"><img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Siddique-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:siddique.se.dev@gmail.com"><img src="https://img.shields.io/badge/Email-siddique.se.dev%40gmail.com-0d3c42?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Sahiwal-Pakistan-134e4a?style=flat-square&logo=googlemaps&logoColor=white" alt="Sahiwal, Pakistan" />
+  <a href="mailto:siddique.se.dev@gmail.com"><img src="https://img.shields.io/badge/Email-siddique.se.dev%40gmail.com-581c87?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Sahiwal-Pakistan-6b21a8?style=flat-square&logo=googlemaps&logoColor=white" alt="Sahiwal, Pakistan" />
 </p>
 
 BS Software Engineering student at COMSATS University Islamabad, Sahiwal Campus (5th semester). My coursework and projects so far have covered data structures, databases, and web development. Recently I have been focusing more on Python and AI, and I am looking for a software internship where AI is part of the work.
@@ -30,5 +30,5 @@ BS Software Engineering student at COMSATS University Islamabad, Sahiwal Campus 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SiddiqueTech&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SiddiqueTech&layout=compact&theme=dracula&hide_border=true&langs_count=6" alt="Most used languages" />
 </p>
