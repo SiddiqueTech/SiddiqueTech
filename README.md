@@ -1,43 +1,26 @@
-# Hi, I'm Muhammad Siddique 👋
+## Muhammad Siddique
 
-**BSSE Student at COMSATS University Islamabad, Sahiwal Campus**  
-Aspiring Software Engineer interested in **Artificial Intelligence** and **Full-Stack Development**.
+BS Software Engineering student at COMSATS University Islamabad, Sahiwal Campus (5th semester).
 
-I enjoy building practical software that solves real-world problems — from AI-powered emergency guidance to database-driven management systems.
+My coursework and projects so far have covered data structures, databases, and web development. Recently I have been focusing more on Python and AI, and I am looking for a software internship where AI is part of the work.
 
-🎓 Currently in my **5th semester** of BS Software Engineering.  
-🔭 Seeking a **software internship with AI involvement** where I can contribute, learn from experienced engineers, and grow as a developer.  
-🌱 Exploring AI-based solutions for real-time problems.  
-📍 Sahiwal, Pakistan
+### Projects
 
-## 🚀 Featured Projects
+**[Flood Evacuation AI Agent](https://github.com/SiddiqueTech/Flood-Evacuation-AI-Agent)** — Python  
+An evacuation guidance system for flood situations. It combines weather data with graph-based routing to suggest safer routes and shows them on a map.
 
-### 🌊 [Flood Evacuation AI Agent](https://github.com/SiddiqueTech/Flood-Evacuation-AI-Agent)
-A smart flood evacuation assistant that combines AI, weather analysis, graph-based routing, and map visualization to provide intelligent evacuation guidance during flood emergencies.  
-**Tech:** Python · AI · Graph Algorithms · Maps
+**[Hospital Management System](https://github.com/SiddiqueTech/Hospital-Management-System)** — PHP, MySQL  
+My 3rd semester DBMS project. It handles patient records, doctors, and appointments using PHP and MySQL (XAMPP).
 
-### 🏥 [Hospital Management System](https://github.com/SiddiqueTech/Hospital-Management-System)
-A database-driven hospital management system developed as a DBMS project, covering patient, doctor, and appointment management.  
-**Tech:** PHP · MySQL · HTML · CSS · XAMPP
+**[Car Parking System](https://github.com/SiddiqueTech/Car_Parking_System)** — Data Structures, HTML/CSS/JavaScript  
+A parking slot management system built around stacks, queues, and arrays for vehicle entry and exit.
 
-### 🚗 [Car Parking System](https://github.com/SiddiqueTech/Car_Parking_System)
-A parking management system built on core Data Structures concepts — Stack, Queue, and Arrays — handling vehicle entry, exit, and parking slot management.  
-**Tech:** Data Structures · HTML · CSS · JavaScript
+### Skills
 
-## 🛠️ Tech Stack
+Python · PHP · JavaScript · C++ · MySQL · HTML/CSS · Git
 
-**Languages:** Python · PHP · JavaScript · C++ · SQL  
-**Web:** HTML · CSS · JavaScript  
-**Database:** MySQL  
-**Tools:** Git · GitHub · XAMPP · VS Code  
-**Core Concepts:** Data Structures & Algorithms · DBMS · OOP · Software Engineering
+### Contact
 
-## 📫 Connect With Me
-
-- **LinkedIn:** [Muhammad Siddique](https://www.linkedin.com/in/muhammad-siddique-4a4258405)
-- **Email:** [siddique.se.dev@gmail.com](mailto:siddique.se.dev@gmail.com)
-- **GitHub:** [@SiddiqueTech](https://github.com/SiddiqueTech)
-
----
-
-⭐ I'm open to internship opportunities and collaboration on meaningful software projects. Feel free to explore my repositories!
+- LinkedIn: [linkedin.com/in/muhammad-siddique-4a4258405](https://www.linkedin.com/in/muhammad-siddique-4a4258405)
+- Email: siddique.se.dev@gmail.com
+- Location: Sahiwal, Pakistan
